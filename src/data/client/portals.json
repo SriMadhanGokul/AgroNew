@@ -1,0 +1,17 @@
+{
+  "Arvimart": {
+    "url": "https://arvimart.com",
+    "color": "#E6B800",
+    "badge": "bg-amberGold text-forestDark"
+  },
+  "Agrospacenaturehub": {
+    "url": "https://agrospacenaturehub.com",
+    "color": "#86EFAC",
+    "badge": "bg-lime-300 text-forestDark"
+  },
+  "Vanamritha": {
+    "url": "https://vanamritha.com",
+    "color": "#38BDF8",
+    "badge": "bg-sky-200 text-forestDark"
+  }
+}

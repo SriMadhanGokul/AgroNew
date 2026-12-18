@@ -1,0 +1,83 @@
+[
+  {
+    "id": "P01",
+    "name": "Deccan Native Nursery & Seed Collective",
+    "type": "Nurseries",
+    "location": "Ramanagara & Bengaluru Rural, Karnataka",
+    "categories": "Heirloom & Indigenous Seeds, Medicinal & Aromatic Saplings, Fruit & Agroforestry Trees",
+    "summary": "Operates open-field propagation beds and mother-plant blocks for native forest species, medicinal herbs, and open-pollinated crop seeds.",
+    "scope": "Sapling supply, heirloom seed multiplication, and open-farm field visits."
+  },
+  {
+    "id": "P02",
+    "name": "Kaveri Cold-Press & Botanical Works",
+    "type": "Manufacturers",
+    "location": "Coimbatore, Tamil Nadu",
+    "categories": "Cold-Pressed (Ghani) Cooking Oils, Cold-Pressed Essential Oils, Herbal Powders",
+    "summary": "Small-scale processing unit equipped with wooden ghani oil extractors, stainless steam stills, and low-temperature herb milling lines.",
+    "scope": "Batch processing, bulk and retail packaging, and quality documentation."
+  },
+  {
+    "id": "P03",
+    "name": "Sahyadri Watershed & Rural Livelihood Trust",
+    "type": "NGOs",
+    "location": "Dharwad, Karnataka",
+    "categories": "Watershed & Hydrology Hardware, Sacred Groves & Biodiversity, Training Courseware",
+    "summary": "Non-profit field organization working on check-dam restoration, community seed banks, and rural water literacy programs.",
+    "scope": "Field implementation, community mobilization, and joint documentation."
+  },
+  {
+    "id": "P04",
+    "name": "Harita Earth Sustainability Solutions Pvt. Ltd.",
+    "type": "Corporate Companies",
+    "location": "Bengaluru, Karnataka",
+    "categories": "Zero-Chemical Soil Testing Kits, Eco-Plaster & Natural Paints, Bio-Fertilizers",
+    "summary": "Enterprise sustainability partner providing environmental testing instruments, low-VOC building materials, and supply-chain reporting tools.",
+    "scope": "Institutional supply, ESG/sustainability programs, and technical logistics."
+  },
+  {
+    "id": "P05",
+    "name": "Nandi Deshi Goshala & Bio-Input Center",
+    "type": "Goshalas",
+    "location": "Chikkaballapur, Karnataka",
+    "categories": "Panchagavya Formulations, A2 Dairy & Cultured Ghee, Cow Dung & Bio-Gas Resources",
+    "summary": "Maintains indigenous cattle herds with fodder plots, compost yards, and standardized preparation units for agricultural and dairy inputs.",
+    "scope": "Goshala input preparation, open-farm demonstrations, and livestock care documentation."
+  },
+  {
+    "id": "P06",
+    "name": "Tungabhadra Millet & Natural Growers Sangha",
+    "type": "Farmer Communities",
+    "location": "Koppal & Ballari, Karnataka",
+    "categories": "Siridhanya & Ancient Millets, Heritage Rice & Pulses, Organic Mulch & Biomass",
+    "summary": "Producer collective of smallholder farms cultivating rainfed millets, native pulses, and intercropped legumes without synthetic pesticides.",
+    "scope": "Direct farm-gate aggregation, seed exchange, and grower field cohorts."
+  },
+  {
+    "id": "P07",
+    "name": "Department of Life Sciences & Agro-Ecology, St. Jude College",
+    "type": "Colleges",
+    "location": "Bengaluru, Karnataka",
+    "categories": "Microscopy & Bio-Lab Supplies, Living Soil & Bio-Substrates, Open-Source SOPs",
+    "summary": "Academic department offering undergraduate/postgraduate teaching labs, soil microbial assay support, and student internship placements.",
+    "scope": "Student research projects, lab testing support, and seminar workshops."
+  },
+  {
+    "id": "P08",
+    "name": "Dr. Ananya Deshmukh & Dr. Vikram Hegde (Research Group)",
+    "type": "Scientists / Researchers / Professors",
+    "location": "Pune & Mysuru, India",
+    "categories": "Soil Microbiology, Nutrigenomics & Millets, Chronobiology & Acoustic Studies",
+    "summary": "Independent and academic researchers specializing in rhizosphere microbial profiling, grain nutrition analysis, and field data methodology.",
+    "scope": "Research advisory, experimental design review, and technical publication."
+  },
+  {
+    "id": "P09",
+    "name": "VanaVriksha Logistics & Ecosystem Commerce Network",
+    "type": "Business Collaborative Partners",
+    "location": "Bengaluru & Hyderabad, India",
+    "categories": "Natural Storage & Packaging, Artisan & Handloom Goods, Regional Distribution",
+    "summary": "Collaborative commercial and distribution partner managing regional warehousing, eco-packaging, and multi-channel fulfillment.",
+    "scope": "Regional fulfillment, joint commercial wings, and partner onboarding."
+  }
+]

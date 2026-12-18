@@ -1,0 +1,47 @@
+[
+  {
+    "id": "Environment & Ecology",
+    "short": "Environment",
+    "color": "#2E7D32"
+  },
+  {
+    "id": "Agriculture & Farming",
+    "short": "Agriculture",
+    "color": "#558B2F"
+  },
+  {
+    "id": "Health & Nutrition",
+    "short": "Nutrition",
+    "color": "#D97706"
+  },
+  {
+    "id": "Traditional Medical Systems",
+    "short": "Traditional Med",
+    "color": "#1A4314"
+  },
+  {
+    "id": "Water, Hydro & Earth",
+    "short": "Water & Earth",
+    "color": "#0284C7"
+  },
+  {
+    "id": "Vedic, Vastu & Space",
+    "short": "Vedic & Space",
+    "color": "#B45309"
+  },
+  {
+    "id": "Sound, Light & Vibration",
+    "short": "Sound & Light",
+    "color": "#7C3AED"
+  },
+  {
+    "id": "Soul, Brain & Mind",
+    "short": "Mind & Brain",
+    "color": "#0D9488"
+  },
+  {
+    "id": "Consciousness & Energy",
+    "short": "Consciousness",
+    "color": "#E6B800"
+  }
+]

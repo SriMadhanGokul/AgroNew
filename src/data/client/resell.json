@@ -1,0 +1,238 @@
+[
+  {
+    "id": "R01",
+    "code": "#R01",
+    "title": "All Kinds of Plants & Seeds",
+    "portal": "Agrospacenaturehub",
+    "color": "#2E7D32",
+    "grad": "from-emerald-900 via-green-700 to-lime-700",
+    "pattern": "pattern-dots",
+    "shortDesc": "Medicinal, fruit, flowering, indoor, forestry saplings, and heirloom native seeds.",
+    "longDesc": "A complete living planting-material catalog connecting regional nurseries and seed banks directly to growers, landscapers, and home gardeners. Every sapling and seed lot is curated for regional adaptability and zero-chemical cultivation.",
+    "tags": [
+      "Medicinal Saplings",
+      "Fruit Trees",
+      "Flowering Plants",
+      "Indoor Plants",
+      "Heirloom Seeds"
+    ],
+    "quality": "Native open-pollinated seed varieties, pest-free hardened saplings, and clear climate/planting guidance.",
+    "svg": "plants"
+  },
+  {
+    "id": "R02",
+    "code": "#R02",
+    "title": "Ayurveda Herbs, Herbal Powders, Raw Herbs & Ayurveda Medicine",
+    "portal": "Arvimart",
+    "color": "#1A4314",
+    "grad": "from-forest via-emerald-900 to-olive",
+    "pattern": "pattern-grid",
+    "shortDesc": "Single-herb churnas, dried roots/barks, classical formulations, and medicated tailas.",
+    "longDesc": "Traditional botanical and classical Ayurvedic wellness preparations sourced from verified herb collectors and clean small-scale manufacturers. Clear origin labels distinguish raw herbs, churnas, and classical formulations.",
+    "tags": [
+      "Single-Herb Churnas",
+      "Dried Roots & Barks",
+      "Classical Formulations",
+      "Medicated Tailas"
+    ],
+    "quality": "Shade-dried botanicals, clean milling, moisture control, and transparent traditional usage labeling.",
+    "svg": "herbs"
+  },
+  {
+    "id": "R03",
+    "code": "#R03",
+    "title": "Eco-Friendly & Sustainable Products",
+    "portal": "Arvimart",
+    "color": "#15803D",
+    "grad": "from-teal-900 via-emerald-800 to-green-700",
+    "pattern": "pattern-dots",
+    "shortDesc": "Bamboo essentials, zero-plastic homeware, biodegradable packaging, and natural fibers.",
+    "longDesc": "Everyday sustainable alternatives designed to replace single-use plastics in homes, offices, and events using renewable bamboo, coir, leaf plates, and natural woven fibers.",
+    "tags": [
+      "Bamboo Essentials",
+      "Zero-Plastic Homeware",
+      "Biodegradable Packaging",
+      "Natural Fibers"
+    ],
+    "quality": "Renewable raw material sourcing, minimal processing, and compostable or reusable lifecycle design.",
+    "svg": "eco"
+  },
+  {
+    "id": "R04",
+    "code": "#R04",
+    "title": "All Agriculture Products & Inputs",
+    "portal": "Agrospacenaturehub",
+    "color": "#558B2F",
+    "grad": "from-lime-900 via-olive to-emerald-800",
+    "pattern": "pattern-grid",
+    "shortDesc": "Organic fertilizers, Panchagavya, Jeevamrutha, bio-pesticides, farm tools, and irrigation kits.",
+    "longDesc": "Field-ready zero-chemical agricultural inputs and durable tools supporting natural farming, orchards, and regenerative soil restoration at smallholder and commercial scales.",
+    "tags": [
+      "Organic Fertilizers",
+      "Panchagavya",
+      "Jeevamrutha",
+      "Bio-Pesticides",
+      "Irrigation Kits"
+    ],
+    "quality": "Non-synthetic formulations, field-tested microbial inputs, and ergonomic tool durability.",
+    "svg": "agri"
+  },
+  {
+    "id": "R05",
+    "code": "#R05",
+    "title": "All Gardening Products & Supplies",
+    "portal": "Agrospacenaturehub",
+    "color": "#4A7C2C",
+    "grad": "from-green-900 via-lime-800 to-olive",
+    "pattern": "pattern-dots",
+    "shortDesc": "Pots, planters, cocopeat, vermicompost, terrace garden kits, and pruning tools.",
+    "longDesc": "Everything needed to establish and maintain thriving home, balcony, and terrace gardens using living compost, breathable planters, and reliable hand tools.",
+    "tags": [
+      "Pots & Planters",
+      "Cocopeat",
+      "Vermicompost",
+      "Terrace Kits",
+      "Pruning Tools"
+    ],
+    "quality": "Balanced growing media, low-EC washed cocopeat, matured vermicompost, and rust-resistant tools.",
+    "svg": "garden"
+  },
+  {
+    "id": "R06",
+    "code": "#R06",
+    "title": "All Kinds of Spiritual & Healing Things",
+    "portal": "Arvimart",
+    "color": "#7C3AED",
+    "grad": "from-indigo-900 via-purple-800 to-forest",
+    "pattern": "pattern-grid",
+    "shortDesc": "Crystals, singing bowls, yantras, rudraksha, natural dhoop/incense, pyramids, and copper vessels.",
+    "longDesc": "Curated traditional and contemplative items supporting meditation spaces, acoustic relaxation, home ambience, and cultural wellness practices.",
+    "tags": [
+      "Crystals",
+      "Singing Bowls",
+      "Yantras & Rudraksha",
+      "Natural Dhoop",
+      "Copper Vessels"
+    ],
+    "quality": "Natural unheated minerals, charcoal-free herbal resins, and artisan-crafted brass/copper finishes.",
+    "svg": "spiritual"
+  },
+  {
+    "id": "R07",
+    "code": "#R07",
+    "title": "Agro-Based Organic Food Products",
+    "portal": "Arvimart",
+    "color": "#D97706",
+    "grad": "from-amber-800 via-orange-700 to-yellow-800",
+    "pattern": "pattern-dots",
+    "shortDesc": "Siridhanya millets, heritage rice, cold-pressed Ghani oils, raw forest honey, jaggery, and spices.",
+    "longDesc": "Nutrient-dense, unpolished staples grown on zero-chemical farms and processed gently via traditional wood-press Ghani extraction and sun-drying.",
+    "tags": [
+      "Siridhanya Millets",
+      "Heritage Rice",
+      "Ghani Oils",
+      "Raw Forest Honey",
+      "Spices"
+    ],
+    "quality": "Single-origin farm traceability, low-heat processing, moisture-safe storage, and no synthetic preservatives.",
+    "svg": "food"
+  },
+  {
+    "id": "R08",
+    "code": "#R08",
+    "title": "Deshi Goshala & A2 Dairy Wellness",
+    "portal": "Arvimart",
+    "color": "#B45309",
+    "grad": "from-amber-900 via-yellow-800 to-forest",
+    "pattern": "pattern-grid",
+    "shortDesc": "Bilona A2 ghee, gou-ark, cow dung cakes, dhoop cones, and traditional dairy essentials.",
+    "longDesc": "Pure indigenous cow-based products sourced directly from partner Deshi Goshalas, supporting sustainable rural livestock care and traditional household rituals.",
+    "tags": [
+      "Bilona A2 Ghee",
+      "Gou-Ark",
+      "Cow Dung Cakes",
+      "Herbal Dhoop Cones"
+    ],
+    "quality": "Indigenous breed traceability, hygienic small-batch preparation, and glass/eco packaging.",
+    "svg": "goshala"
+  },
+  {
+    "id": "R09",
+    "code": "#R09",
+    "title": "Natural Bodycare, Bath & Herbal Cosmetics",
+    "portal": "Arvimart",
+    "color": "#0D9488",
+    "grad": "from-teal-900 via-cyan-800 to-emerald-800",
+    "pattern": "pattern-dots",
+    "shortDesc": "Handmade soaps, ubtan, herbal shampoos, tooth powders, essential oils, and mud packs.",
+    "longDesc": "Gentle, plant-based personal care crafted without harsh sulfates or synthetic fragrances, combining classical botanical powders, clays, and steam-distilled oils.",
+    "tags": [
+      "Handmade Soaps",
+      "Ubtan Powders",
+      "Herbal Shampoos",
+      "Tooth Powder",
+      "Mud Packs"
+    ],
+    "quality": "Transparent botanical ingredient lists, gentle cold-process curing, and eco-conscious packaging.",
+    "svg": "bodycare"
+  },
+  {
+    "id": "R10",
+    "code": "#R10",
+    "title": "Garden Design, Landscaping & Ecospace Kits",
+    "portal": "Vanamritha",
+    "color": "#0284C7",
+    "grad": "from-sky-900 via-teal-800 to-forest",
+    "pattern": "pattern-grid",
+    "shortDesc": "Terrace gardens, Miyawaki micro-forests, vertical walls, ponds, rainwater & natural architecture.",
+    "longDesc": "Turnkey ecological design solutions delivered via Vanamritha — transforming urban rooftops, campuses, and rural estates into cooling, water-wise living landscapes.",
+    "tags": [
+      "Terrace Gardens",
+      "Miyawaki Forests",
+      "Vertical Walls",
+      "Eco-Ponds",
+      "Rainwater Kits"
+    ],
+    "quality": "Site-specific native plant palettes, passive rainwater integration, and low-maintenance ecological layouts.",
+    "svg": "design"
+  },
+  {
+    "id": "R11",
+    "code": "#R11",
+    "title": "Biodiversity, Conservation & Reforestation",
+    "portal": "Vanamritha",
+    "color": "#0F766E",
+    "grad": "from-emerald-950 via-teal-900 to-olive",
+    "pattern": "pattern-dots",
+    "shortDesc": "Native forest saplings, sacred grove restoration, soil/water conservation, and afforestation programs.",
+    "longDesc": "Structured conservation and afforestation initiatives dedicated to habitat restoration, native biodiversity corridors, watershed recharge, and long-term natural resource protection.",
+    "tags": [
+      "Native Saplings",
+      "Sacred Groves",
+      "Soil & Water Conservation",
+      "Afforestation"
+    ],
+    "quality": "Biodiversity-first native species mix, multi-year survival tracking, and watershed-aligned planting.",
+    "svg": "forest"
+  },
+  {
+    "id": "R12",
+    "code": "#R12",
+    "title": "Artisan, Handloom, Knowledge & Workshop Kits",
+    "portal": "Arvimart",
+    "color": "#9333EA",
+    "grad": "from-stone-900 via-amber-900 to-forest",
+    "pattern": "pattern-grid",
+    "shortDesc": "Arvi heritage apparel, natural-dyed textiles, ancient texts, training manuals, and DIY science kits.",
+    "longDesc": "Preserving regional craft lineages and Agrospace knowledge archives through naturally dyed handloom textiles, curated texts, and hands-on learning kits.",
+    "tags": [
+      "Arvi Handloom",
+      "Natural-Dyed Textiles",
+      "Ancient Texts",
+      "Training Manuals",
+      "DIY Kits"
+    ],
+    "quality": "Fair artisan sourcing, authentic natural fibers/dyes, and clearly structured educational manuals.",
+    "svg": "artisan"
+  }
+]

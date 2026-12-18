@@ -1,0 +1,47 @@
+[
+  {
+    "id": "Living Soil, Seeds & Planting",
+    "short": "Seeds & Soil",
+    "color": "#2E7D32"
+  },
+  {
+    "id": "Deshi Goshala & Livestock",
+    "short": "Goshala & Dairy",
+    "color": "#558B2F"
+  },
+  {
+    "id": "Botanical, Herbal & Raw Extracts",
+    "short": "Botanicals & Herbs",
+    "color": "#15803D"
+  },
+  {
+    "id": "Ancient Grains, Nutrition & Foods",
+    "short": "Grains & Foods",
+    "color": "#D97706"
+  },
+  {
+    "id": "Wellness, Therapy & Bodycare",
+    "short": "Wellness & Care",
+    "color": "#1A4314"
+  },
+  {
+    "id": "Eco-Architecture & Vastu Materials",
+    "short": "Eco & Vastu Build",
+    "color": "#B45309"
+  },
+  {
+    "id": "Sound, Light, Crystal & Sensory",
+    "short": "Sound & Sensory",
+    "color": "#7C3AED"
+  },
+  {
+    "id": "Farm Tools, Lab & Field Kits",
+    "short": "Tools & Lab Kits",
+    "color": "#0284C7"
+  },
+  {
+    "id": "Knowledge Archives & Community",
+    "short": "Archives & Network",
+    "color": "#E6B800"
+  }
+]
